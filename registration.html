@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - SneakerHub</title>
+    <link rel="stylesheet" href="assets/css/registration.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="assets/js/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <img src="assets/images/logo.png" alt="logo" class="logo" id="homeLogo">
+            <div class="menu-text">
+                <a href="index.html">Home</a>
+                <a href="women.html">Women</a>
+                <a href="men.html">Men</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="nav-buttons">
+                <div class="cart-icon" id="cartIcon">
+                    <img src="assets/images/cart.png" alt="Shopping Cart" class="cart-logo">
+                    <span class="cart-count">0</span>
+                </div>
+                <a href="shop.html">
+                <button class="primary" id="shopBtn">Shop Now</button>
+                </a>
+                <a href="login.html">
+                <button id="loginBtn">Login</button>
+                </a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="auth-container">
+            <div class="auth-shell">
+                <article class="auth-panel auth-panel-brand">
+                    <p class="auth-eyebrow">New Member Registration</p>
+                    <h1>Join the drop before it disappears.</h1>
+                    <p class="auth-copy">Create your SneakerHub account to save favorites, manage your cart, and stay ready for the next limited release.</p>
+                    <div class="auth-highlights">
+                        <div class="auth-highlight">
+                            <span class="auth-highlight-number">01</span>
+                            <p>Build your profile once and check out faster next time.</p>
+                        </div>
+                        <div class="auth-highlight">
+                            <span class="auth-highlight-number">02</span>
+                            <p>Keep track of new arrivals and the pairs you want most.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <section class="auth-panel auth-panel-form">
+                    <div class="auth-card">
+                        <p class="form-kicker">Register</p>
+                        <h2>Create your account</h2>
+                        <p class="form-copy">Set up your details to start shopping and saving your picks.</p>
+
+                        <form id="reg-form" class="register-form">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" name="name" placeholder="Your full name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="password">Password</label>
+                                <input type="password" id="password" name="password" placeholder="Create a password" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="confirm">Confirm Password</label>
+                                <input type="password" id="confirm" name="confirm" placeholder="Repeat your password" required>
+                            </div>
+                            <button type="submit" class="auth-button">Register</button>
+                        </form>
+
+                        <p class="auth-alt">Already have an account? <a href="login.html">Login here</a></p>
+                    </div>
+                </section>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Designed by TABUNDA, KARL EVAN R. - BSIT-12A3</p>
+    </footer>
+    </body>
+</html>
